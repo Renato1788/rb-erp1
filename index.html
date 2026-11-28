@@ -91,10 +91,16 @@
             </select>
           </label>
           <label id="valueField">Valor
-            <input id="recordValue" name="value" type="text" placeholder="R$ 0,00">
+            <input id="recordValue" name="value" type="number" min="0" step="0.01" placeholder="0,00">
           </label>
           <label class="full">Descrição
-            <input id="recordName" name="name" type="text" required placeholder="Nome do cliente, produto ou venda">
+            <input id="recordName" name="name" type="text" maxlength="100" required placeholder="Nome do cliente, produto ou venda">
+          </label>
+          <label class="full" id="contactField" hidden>Contato do cliente
+            <input id="recordContact" name="contact" type="email" maxlength="120" placeholder="email@exemplo.com">
+          </label>
+          <label id="quantityField" hidden>Quantidade em estoque
+            <input id="recordQuantity" name="quantity" type="number" min="0" step="1" placeholder="0">
           </label>
         </div>
         <div class="modal-actions">
